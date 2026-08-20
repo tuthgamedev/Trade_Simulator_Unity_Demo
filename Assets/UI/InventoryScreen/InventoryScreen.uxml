@@ -1,0 +1,4 @@
+<!-- File: InventoryScreen.uxml | Fungsi: Struktur UI Inventory Screen -->
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+	<ui:VisualElement name="inventory-screen" />
+</ui:UXML>

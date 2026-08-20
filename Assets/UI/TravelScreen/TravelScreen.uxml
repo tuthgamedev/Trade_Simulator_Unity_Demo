@@ -1,0 +1,4 @@
+<!-- File: TravelScreen.uxml | Fungsi: Struktur UI Travel Screen -->
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+	<ui:VisualElement name="travel-screen" />
+</ui:UXML>

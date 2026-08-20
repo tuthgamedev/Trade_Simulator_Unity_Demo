@@ -1,0 +1,4 @@
+<!-- File: MainHud.uxml | Fungsi: Struktur UI Main HUD -->
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+	<ui:VisualElement name="main-hud" />
+</ui:UXML>

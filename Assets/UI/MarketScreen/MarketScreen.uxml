@@ -1,0 +1,4 @@
+<!-- File: MarketScreen.uxml | Fungsi: Struktur UI Market Screen -->
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+	<ui:VisualElement name="market-screen" />
+</ui:UXML>

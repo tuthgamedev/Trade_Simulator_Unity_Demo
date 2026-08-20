@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df553391f17e1ed4a90318e890015fc7, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  startingGold: 1000
+  cargoCapacity: 20
+  startingDay: 1
+  economyNoiseMinimum: 0.9
+  economyNoiseMaximum: 1.1
+  availableItems:
+  - {fileID: 11400000, guid: 1d93064e5c4ce514894acf4140ee887e, type: 2}
+  - {fileID: 11400000, guid: 761553215c0abb348986eaaefb9f86b9, type: 2}
+  availableLocations:
+  - {fileID: 11400000, guid: 9a9f86133a1f74d4ab095f80c1713fa3, type: 2}
+  - {fileID: 11400000, guid: 789285072887bb143b95948716f57395, type: 2}
+  startingLocation: {fileID: 11400000, guid: 9a9f86133a1f74d4ab095f80c1713fa3, type: 2}
