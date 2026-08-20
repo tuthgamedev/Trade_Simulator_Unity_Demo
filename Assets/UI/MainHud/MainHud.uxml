@@ -1,4 +1,9 @@
 <!-- File: MainHud.uxml | Fungsi: Struktur UI Main HUD -->
 <ui:UXML xmlns:ui="UnityEngine.UIElements">
-	<ui:VisualElement name="main-hud" />
+	<ui:VisualElement name="main-hud" class="hud-panel">
+		<ui:Label name="gold-label" class="hud-value" />
+		<ui:Label name="day-label" class="hud-value" />
+		<ui:Label name="location-label" class="hud-value" />
+		<ui:Label name="cargo-label" class="hud-value" />
+	</ui:VisualElement>
 </ui:UXML>
